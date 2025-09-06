@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>User Registration Form</title>
+</head>
+<body>
+
+  <!-- University Header -->
+  <h1 align="center">Parul University</h1>
+  <p align="center">
+    P.O. Limda, Ta. Waghodia, Dist. Vadodara, Gujarat - 391760, India <br>
+    Contact: +91 2668 260300 | Website: www.paruluniversity.ac.in
+  </p>
+  <hr>
+
+  <!-- Form Heading -->
+  <h2 align="center">User Registration Form</h2>
+  <form align="center">
+
+    <!-- Full Name -->
+    <label for="name"><b>Full Name:</b></label>
+    <input type="text" id="name" name="name" required>
+    <br><br>
+
+    <!-- Email -->
+    <label for="email"><b>Email:</b></label>
+    <input type="email" id="email" name="email" required>
+    <br><br>
+
+    <!-- Password -->
+    <label for="password"><b>Password:</b></label>
+    <input type="password" id="password" name="password" required>
+    <br><br>
+
+    <!-- Gender -->
+    <label><b>Gender:</b></label>
+    <input type="radio" id="male" name="gender" value="Male"> Male
+    <input type="radio" id="female" name="gender" value="Female"> Female
+    <input type="radio" id="other" name="gender" value="Other"> Other
+    <br><br>
+
+    <!-- Hobbies -->
+    <label><b>Hobbies:</b></label>
+    <input type="checkbox" name="hobby" value="Reading"> Reading
+    <input type="checkbox" name="hobby" value="Traveling"> Traveling
+    <input type="checkbox" name="hobby" value="Gaming"> Gaming
+    <input type="checkbox" name="hobby" value="Music"> Music
+    <br>
+    Other Hobbies: <input type="text" name="other_hobby" placeholder="Enter your hobby">
+    <br><br>
+
+    <!-- Country -->
+    <label for="country"><b>Country:</b></label>
+    <select id="country" name="country">
+      <option value="India">India</option>
+      <option value="USA">USA</option>
+      <option value="UK">UK</option>
+    </select>
+    <br><br>
+
+    <!-- Buttons -->
+    <input type="submit" value="Register">
+    <input type="reset" value="Reset">
+  </form>
+
+  <hr>
+  <p align="center"><i>© 2025 Parul University</i></p>
+
+</body>
+</html>
+
